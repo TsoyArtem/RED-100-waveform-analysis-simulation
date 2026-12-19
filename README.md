@@ -5,3 +5,5 @@ simulation.cpp processes oscilloscope measurements, extracts signal characterist
 Pulse_analysis.cpp identifies individual pulses in oscilloscope waveforms and calculate their physical characteristics, including amplitude(in mV), area(in nV*s), baseline(voltage offset, in mV), noise(from electronics, in mV), and full width at half maximum (FWHM, in s). It implements automated pulse detection, waveform visualization, and storage of extracted measurements in ROOT TTrees for further statistical analysis.
 
 !!!Important!!! CERN ROOT Framework required. Official source: https://root.cern/
+
+Note: Developed in 2023–2024 as part of my Bachelor's thesis in collaboration with the MEPhI Interdepartmental Laboratory of Experimental Nuclear Physics.
